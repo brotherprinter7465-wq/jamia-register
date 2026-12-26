@@ -5,9 +5,9 @@
 <title>الکبیر ڈیجیٹل ڈائری</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="qrcode.min.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js"></script>
+<script src="jsqr.min.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js'"></script>
 <style>
 :root{--bg:#f6f4ee;--card:#fff;--tx:#1d2b24;--mu:#66736c;--ac:#1b6b4a;--bd:#dcd8cc;--wa:#dcf8c6;--g:#2e9e5b;--y:#e0a30b;--r:#d0453b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201a;--card:#1d2d25;--tx:#eaf1ed;--mu:#9bb0a5;--ac:#4cc28a;--bd:#2f4439;--wa:#1f4a35}}
@@ -52,8 +52,7 @@ select{font:inherit;font-size:16px;padding:4px;border:1px solid var(--bd);border
 .idc .qq{margin:4px auto;background:#fff;padding:2px}
 .idc .if{margin-top:auto;font-size:9px;border-top:1px solid #aaa;padding-top:2px;width:100%}
 @media print{.pc .hd{display:none}.pc #cd{gap:4mm}}
-:root{--bg:#f7f1e1;--card:#fffdf6;--ac:#14664a;--bd:#e0cf9f;--gd:#b8913a;--nq:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Alvi Nastaleeq","Noto Naskh Arabic",serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f2019;--card:#18302a;--ac:#5fd0a0;--bd:#54492a;--gd:#d9b560}}
+:root{--bg:#f7f1e1;--card:#fffdf6;--ac:#14664a;--bd:#e0cf9f;--gd:#b8913a;--nq:"Noto Naskh Arabic",serif;--card:#18302a;--ac:#5fd0a0;--bd:#54492a;--gd:#d9b560}}
 :root[data-theme="dark"]{--bg:#0f2019;--card:#18302a;--ac:#5fd0a0;--bd:#54492a;--gd:#d9b560}
 @media screen{body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%231b6b4a' stroke-opacity='.10' stroke-width='1'%3E%3Crect x='15' y='15' width='30' height='30'/%3E%3Crect x='15' y='15' width='30' height='30' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");background-attachment:fixed}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d9b560' stroke-opacity='.09' stroke-width='1'%3E%3Crect x='15' y='15' width='30' height='30'/%3E%3Crect x='15' y='15' width='30' height='30' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E")}}}

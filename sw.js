@@ -1,4 +1,4 @@
-const CACHE = "alkabeer-diary-v1";
+const CACHE = "alkabeer-diary-v3";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
