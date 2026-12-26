@@ -2,7 +2,7 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>جامعہ — مکمل رجسٹر</title>
+<title>الکبیر ڈیجیٹل ڈائری</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -78,6 +78,13 @@ a{color:var(--ac)}
 @media print{body.prt>*{display:none!important}body.prt>#p5{display:block!important}body.prt>#p5 .np{display:none!important}}body.phys .att{display:none!important}
 #lock{display:none;position:fixed;inset:0;background:rgba(13,42,32,.95);z-index:50;align-items:center;justify-content:center;padding:16px}#lock .c{max-width:320px;width:100%;text-align:center}#ed .c{border-color:var(--gd)}#ed input,#ed select{margin-bottom:4px}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B5E20">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الکبیر ڈائری">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 </head>
 <body>
 <div class="c hd"><div class="bis">بسم اللہ الرحمن الرحیم</div><label id="lg" class="lg" for="lf"><img id="li" alt=""><span id="lp">＋<br>لوگو</span></label><div style="text-align:center"><button class="x" id="lrm" style="display:none">🗑 لوگو ہٹائیں</button></div><input type="file" id="lf" accept="image/*" style="display:none"><input type="file" id="sf" accept="image/*" style="display:none"><input id="jn" placeholder="جامعہ کا نام لکھیں"><input id="cn" placeholder="کلاس کا نام (مثلاً حفظ — پہلی کلاس)"></div>
@@ -113,7 +120,7 @@ a{color:var(--ac)}
 <label style="margin-top:6px"><input type="checkbox" id="sc" style="width:auto"> کارڈ پر شناختی کارڈ / ب فارم نمبر چھاپیں</label>
 <label><input type="checkbox" id="sp" style="width:auto"> کارڈ پر والد کا فون نمبر چھاپیں</label>
 <p class="n">کارڈ پر جامعہ کا نام، لوگو، بچے کا نام، ولدیت، کلاس، رجسٹر نمبر، QR، تصویر (اگر لگی ہو) اور نیچے جامعہ کا پتا و فون آتا ہے۔ ولدیت اور شناختی نمبر "طلبہ" ٹیب میں ہر بچے کے ساتھ لکھیں۔</p>
-<div class="c"><label>گوگل شیٹ کا لنک (Apps Script ویب ایپ کا URL)</label><input id="gu" placeholder="https://script.google.com/macros/s/.../exec"><div class="row" style="margin-top:6px"><button class="o" id="ps">⬆ ابھی شیٹ میں بھیجیں</button><button class="o" id="pl">⬇ شیٹ سے ڈیٹا لیں</button></div><div class="n" id="sst"></div><p class="n">یہ لنک ایک بار لکھنے سے ہر تبدیلی خود شیٹ میں جائے گی۔ نئے کمپیوٹر پر فائل کھول کر یہی لنک لکھیں اور "شیٹ سے ڈیٹا لیں" دبائیں۔</p></div>
+<div class="c"><label>گوگل شیٹ ویب ایپ URL (Apps Script)</label><input id="gu" placeholder="https://script.google.com/macros/s/.../exec"><div class="row" style="margin-top:6px"><button class="o" id="ps">⬆ ابھی شیٹ میں بھیجیں</button><button class="o" id="pl">⬇ شیٹ سے ڈیٹا لیں</button></div><div class="n" id="sst"></div><p class="n">یہ لنک ایک بار لکھنے سے ہر تبدیلی خود شیٹ میں جائے گی۔ نئے کمپیوٹر پر فائل کھول کر یہی لنک لکھیں اور "شیٹ سے ڈیٹا لیں" دبائیں۔</p></div>
 <div class="c np"><h3>⚙️ اوقات اور رعایت</h3><div class="r"><label>صبح آمد<input type="time" id="sMi"></label><label>صبح روانگی<input type="time" id="sMo"></label><label>ظہر کے بعد آمد<input type="time" id="sAi"></label><label>عصر روانگی<input type="time" id="sAo"></label></div><label style="margin-top:6px">رعایتی منٹ (اس سے کم دیر شمار نہیں ہوگی)<input type="number" id="sGr" min="0" max="30"></label><p class="n">سردی اور گرمی میں یہ اوقات بدلتے رہیں۔ تاخیر اور جلدی روانگی کے منٹ ایک دن میں جمع ہوتے ہیں۔</p><h3 style="margin-top:10px">🔒 PIN</h3><div class="row"><input id="pinI" type="password" inputmode="numeric" placeholder="نیا PIN"><button id="pinS">محفوظ کریں</button><button class="x" id="pinR">PIN ہٹائیں</button></div></div>
 <button id="pc">🖨 کارڈ چھاپیں</button></div>
 <div id="ed"></div>
@@ -335,5 +342,6 @@ function tab(n){[1,2,3,4,5,6].forEach(i=>{$("p"+i).style.display=i==n?"":"none";
 $("b1").onclick=()=>tab(1);$("b2").onclick=()=>tab(2);$("b3").onclick=()=>tab(3);$("b4").onclick=()=>tab(4);$("b5").onclick=()=>tab(5);$("b6").onclick=()=>tab(6);
 setS(ses);applyPhys();initSet();lockCheck();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script>
 </body>
 </html>
