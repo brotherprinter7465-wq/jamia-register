@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>جامعہ — مکمل رجسٹر</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js"></script>
+<style>
+:root{--bg:#f6f4ee;--card:#fff;--tx:#1d2b24;--mu:#66736c;--ac:#1b6b4a;--bd:#dcd8cc;--wa:#dcf8c6;--g:#2e9e5b;--y:#e0a30b;--r:#d0453b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201a;--card:#1d2d25;--tx:#eaf1ed;--mu:#9bb0a5;--ac:#4cc28a;--bd:#2f4439;--wa:#1f4a35}}
+:root[data-theme="dark"]{--bg:#14201a;--card:#1d2d25;--tx:#eaf1ed;--mu:#9bb0a5;--ac:#4cc28a;--bd:#2f4439;--wa:#1f4a35}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Naskh Arabic","Geeza Pro",serif;line-height:1.8;padding:12px;max-width:640px;margin-inline:auto}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 12px;margin:10px 0}
+input{width:100%;font:inherit;font-size:16px;padding:4px 8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+#jn{font-size:24px;font-weight:700;text-align:center;color:var(--ac);border:0;border-bottom:2px solid var(--ac);border-radius:0;background:transparent}
+#cn{text-align:center;font-size:18px;margin-top:4px;border:0;background:transparent}
+button,.bt{font:inherit;font-size:15px;border:0;border-radius:10px;padding:6px 12px;background:var(--ac);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.o{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.x{background:transparent;color:var(--r);border:1px solid var(--bd);padding:2px 10px;font-size:14px}
+.tabs,.m,.r{display:grid;gap:8px}
+.tabs{grid-template-columns:repeat(3,1fr)}.m,.r{grid-template-columns:1fr 1fr}
+.tabs button,.m button{background:transparent;color:var(--ac);border:2px solid var(--ac);font-weight:700;font-size:16px}
+.tabs button.on,.m button.on{background:var(--ac);color:#fff}
+.k{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-size:12px;color:var(--mu)}
+.k b{display:block;font-size:20px;color:var(--tx)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.d{width:12px;height:12px;border-radius:50%;flex:none}.g{background:var(--g)}.y{background:var(--y)}.rd{background:var(--r)}
+.nm{flex:1;font-weight:700;min-width:120px}
+.tm{font-size:12px;color:var(--mu);font-weight:400}
+.n{color:var(--mu);font-size:13px}
+.p{margin-top:8px;border-top:1px dashed var(--bd);padding-top:8px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+label{font-size:13px;color:var(--mu);display:block}
+.wa{background:var(--wa);border-radius:10px;padding:10px;white-space:pre-wrap;font-size:15px;margin:8px 0}
+.s{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}
+.q{background:#fff;padding:6px;border-radius:8px;border:1px solid var(--bd);width:108px;height:108px;display:flex;align-items:center;justify-content:center}
+#t{position:sticky;top:env(safe-area-inset-top,0px);background:var(--ac);color:#fff;border-radius:10px;padding:6px 12px;margin:6px 0;display:none;z-index:5}
+#cam{display:none}#cam video{width:100%;border-radius:12px;max-height:260px;object-fit:cover}
+#big{display:none;text-align:center;font-size:30px;font-weight:700;padding:14px;border-radius:12px;background:var(--g);color:#fff;margin:8px 0}#big.o2{background:var(--y)}
+#ce{color:var(--r);font-size:14px}
+.av{border-radius:50%;object-fit:cover;flex:none}.bg{width:72px;height:72px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-inline-start:10px}
+select{font:inherit;font-size:16px;padding:4px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+.tabs button{font-size:14px;padding:6px 2px}
+.idc{width:54mm;min-height:86mm;background:#fff;color:#111;border:1px solid #666;border-radius:8px;padding:4px;text-align:center;font-size:11px;line-height:1.7;display:flex;flex-direction:column;align-items:center;break-inside:avoid}
+.idc .ih{display:flex;align-items:center;gap:4px;justify-content:center;background:#1b6b4a;color:#fff;border-radius:6px;padding:2px 4px;width:100%;font-size:12px}
+.idc .ih img{height:20px}
+.idc .qq{margin:4px auto;background:#fff;padding:2px}
+.idc .if{margin-top:auto;font-size:9px;border-top:1px solid #aaa;padding-top:2px;width:100%}
+@media print{.pc .hd{display:none}.pc #cd{gap:4mm}}
+:root{--bg:#f7f1e1;--card:#fffdf6;--ac:#14664a;--bd:#e0cf9f;--gd:#b8913a;--nq:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Alvi Nastaleeq","Noto Naskh Arabic",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f2019;--card:#18302a;--ac:#5fd0a0;--bd:#54492a;--gd:#d9b560}}
+:root[data-theme="dark"]{--bg:#0f2019;--card:#18302a;--ac:#5fd0a0;--bd:#54492a;--gd:#d9b560}
+@media screen{body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%231b6b4a' stroke-opacity='.10' stroke-width='1'%3E%3Crect x='15' y='15' width='30' height='30'/%3E%3Crect x='15' y='15' width='30' height='30' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");background-attachment:fixed}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d9b560' stroke-opacity='.09' stroke-width='1'%3E%3Crect x='15' y='15' width='30' height='30'/%3E%3Crect x='15' y='15' width='30' height='30' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E")}}}
+.c{border:1px solid var(--bd);box-shadow:0 2px 8px rgba(120,90,20,.10);border-radius:16px}
+.hd{border:2px double var(--gd);text-align:center}
+.bis{color:var(--gd);font-family:"Noto Naskh Arabic",serif;font-size:15px;line-height:2}
+#jn{font-family:"Noto Naskh Arabic",serif;line-height:2;border-bottom:2px solid var(--gd);color:var(--ac);font-size:19px;padding:2px 6px 6px}
+#cn{font-family:"Noto Naskh Arabic",serif;line-height:2;font-size:14px}
+.tabs button,.m button{font-family:var(--nq);line-height:1.9;padding:1px 2px 7px;border-color:var(--gd);border-radius:14px}
+.tabs button{font-size:14px}.m button{font-size:15px}
+.tabs button.on,.m button.on{background:linear-gradient(135deg,var(--ac),#0d4a35);color:#fff}
+.nm{font-family:var(--nq);line-height:1.9}.nm .tm{font-family:"Noto Naskh Arabic","Geeza Pro",serif}
+.lg{width:104px;height:104px;border-radius:50%;margin:2px auto 6px;border:3px solid var(--gd);display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;cursor:pointer;box-shadow:0 0 0 4px var(--card),0 0 0 5px var(--gd)}
+.lg img{width:100%;height:100%;object-fit:contain;display:none}
+.lg span{color:#66736c;font-size:13px;line-height:1.5}
+.sh{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.shb{background:var(--card);width:100%;max-width:640px;border-radius:18px 18px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));display:grid;gap:8px}
+.shb button{font-size:17px;padding:10px}
+#shD{background:transparent;color:var(--r);border:1px solid var(--bd)}.shl{display:block;text-align:center;background:var(--ac);color:#fff;border-radius:10px;padding:10px;font-size:17px;cursor:pointer}
+a{color:var(--ac)}
+@media print{body{background:#fff;color:#000;padding:0}.np{display:none!important}.c{break-inside:avoid;border-color:#999}input{border:0;background:transparent;color:#000}}
+@media print{body.prt>*{display:none!important}body.prt>#p5{display:block!important}body.prt>#p5 .np{display:none!important}}body.phys .att{display:none!important}
+#lock{display:none;position:fixed;inset:0;background:rgba(13,42,32,.95);z-index:50;align-items:center;justify-content:center;padding:16px}#lock .c{max-width:320px;width:100%;text-align:center}#ed .c{border-color:var(--gd)}#ed input,#ed select{margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="c hd"><div class="bis">بسم اللہ الرحمن الرحیم</div><label id="lg" class="lg" for="lf"><img id="li" alt=""><span id="lp">＋<br>لوگو</span></label><div style="text-align:center"><button class="x" id="lrm" style="display:none">🗑 لوگو ہٹائیں</button></div><input type="file" id="lf" accept="image/*" style="display:none"><input type="file" id="sf" accept="image/*" style="display:none"><input id="jn" placeholder="جامعہ کا نام لکھیں"><input id="cn" placeholder="کلاس کا نام (مثلاً حفظ — پہلی کلاس)"></div>
+<div class="tabs np"><button id="b1" class="on">📋 آج</button><button id="b2">👥 طلبہ</button><button id="b4">🪪 کارڈ</button><button id="b5">📊 رپورٹس</button><button id="b6">📣 پیغام / پوسٹ</button><button id="b3">💾 بیک اپ</button></div>
+<div id="lock"><div class="c"><h3>PIN درج کریں</h3><input id="lkp" type="password" inputmode="numeric"><div class="row" style="margin-top:8px;justify-content:center"><button id="lk">کھولیں</button></div></div></div>
+<div id="t"></div>
+
+<div id="p1" class="np">
+<div class="c"><button id="phy" class="o" style="width:100%"></button></div><div class="c"><label>تاریخ</label><input type="date" id="dt"></div>
+<div class="m"><button id="s1" class="on">🌅 صبح کا وقت</button><button id="s2">🌇 دوپہر کا وقت</button></div>
+<div class="m att" style="margin-top:8px"><button id="mi" class="on">🟢 آمد کا موڈ</button><button id="mo">🟡 روانگی کا موڈ</button></div>
+<div class="row att" style="margin:8px 0"><button id="cb">📷 کیمرے سے QR سکین کریں</button><button class="o" id="ph">📸 تصویر لے کر سکین</button><button class="o" id="sn">🔊 آواز: چالو</button><input type="file" id="pf" accept="image/*" capture="environment" style="display:none"></div>
+<div id="big" class="att"></div><p id="ce" class="att"></p>
+<div id="cam" class="c att"><video id="v" playsinline muted></video><p class="n">بچے کا QR کیمرے کے سامنے لائیں۔ سکین ہوتے ہی وقت لگ جائے گا۔</p></div>
+<div class="c k att" id="k"></div>
+<div id="list"></div>
+</div>
+
+<div id="p2" style="display:none">
+<div class="c np"><div class="r"><input id="nn" placeholder="بچے کا نام"><input id="np" inputmode="tel" placeholder="والد کا واٹس ایپ نمبر"></div>
+<button id="add">➕ بچہ شامل کریں</button><p class="n">شامل کرتے ہی QR بن جاتا ہے۔ نمبر 0300-1234567 کی شکل میں لکھیں۔</p></div>
+<div class="n" id="cnt"></div><div id="sl"></div>
+<div class="c np"><button id="pr">🖨 سب QR چھاپیں</button></div>
+</div>
+
+<div id="p3" class="np" style="display:none">
+<div class="c"><div class="row"><button id="bk">💾 بیک اپ (واپسی کے لیے)</button><button id="lst">📄 مکمل فہرست (نستعلیق)</button><button class="o" id="rs">📂 بیک اپ واپس لائیں</button><input type="file" id="fl" accept=".json" style="display:none"></div>
+<p class="n"><b>بیک اپ</b> فائل صرف ڈیٹا واپس لانے کے لیے ہے، اسے پڑھنے کے لیے نہیں۔ پڑھنے اور چھاپنے کے لیے "مکمل فہرست" ڈاؤن لوڈ کریں، جو نستعلیق میں طلبہ کی فہرست اور ہر دن کی حاضری و سبق کا جدول دیتی ہے۔</p><p class="n">معلومات اسی فون کے براؤزر میں محفوظ رہتی ہیں۔ ہفتے میں ایک بار بیک اپ ڈاؤن لوڈ کر کے واٹس ایپ پر اپنے آپ کو بھیج دیں۔ دوسرے استاد کو یہ فائل دیں تو وہ اپنی کلاس کے طلبہ نئے سرے سے شامل کر لے۔ اگر پوری کلاس منتقل کرنی ہو تو بیک اپ فائل بھی دیں اور وہ "واپس لائیں" سے کھول لے۔</p></div>
+</div>
+
+<div id="p4" style="display:none">
+<div class="c np"><label>جامعہ کا پتا (کارڈ کے نیچے چھپے گا)</label><input id="ad" placeholder="مکمل پتا"><label style="margin-top:6px">جامعہ کا فون نمبر</label><input id="jp" inputmode="tel" placeholder="03XX-XXXXXXX">
+<label style="margin-top:6px"><input type="checkbox" id="sc" style="width:auto"> کارڈ پر شناختی کارڈ / ب فارم نمبر چھاپیں</label>
+<label><input type="checkbox" id="sp" style="width:auto"> کارڈ پر والد کا فون نمبر چھاپیں</label>
+<p class="n">کارڈ پر جامعہ کا نام، لوگو، بچے کا نام، ولدیت، کلاس، رجسٹر نمبر، QR، تصویر (اگر لگی ہو) اور نیچے جامعہ کا پتا و فون آتا ہے۔ ولدیت اور شناختی نمبر "طلبہ" ٹیب میں ہر بچے کے ساتھ لکھیں۔</p>
+<div class="c"><label>گوگل شیٹ کا لنک (Apps Script ویب ایپ کا URL)</label><input id="gu" placeholder="https://script.google.com/macros/s/.../exec"><div class="row" style="margin-top:6px"><button class="o" id="ps">⬆ ابھی شیٹ میں بھیجیں</button><button class="o" id="pl">⬇ شیٹ سے ڈیٹا لیں</button></div><div class="n" id="sst"></div><p class="n">یہ لنک ایک بار لکھنے سے ہر تبدیلی خود شیٹ میں جائے گی۔ نئے کمپیوٹر پر فائل کھول کر یہی لنک لکھیں اور "شیٹ سے ڈیٹا لیں" دبائیں۔</p></div>
+<div class="c np"><h3>⚙️ اوقات اور رعایت</h3><div class="r"><label>صبح آمد<input type="time" id="sMi"></label><label>صبح روانگی<input type="time" id="sMo"></label><label>ظہر کے بعد آمد<input type="time" id="sAi"></label><label>عصر روانگی<input type="time" id="sAo"></label></div><label style="margin-top:6px">رعایتی منٹ (اس سے کم دیر شمار نہیں ہوگی)<input type="number" id="sGr" min="0" max="30"></label><p class="n">سردی اور گرمی میں یہ اوقات بدلتے رہیں۔ تاخیر اور جلدی روانگی کے منٹ ایک دن میں جمع ہوتے ہیں۔</p><h3 style="margin-top:10px">🔒 PIN</h3><div class="row"><input id="pinI" type="password" inputmode="numeric" placeholder="نیا PIN"><button id="pinS">محفوظ کریں</button><button class="x" id="pinR">PIN ہٹائیں</button></div></div>
+<button id="pc">🖨 کارڈ چھاپیں</button></div>
+<div id="ed"></div>
+<div id="cd" style="display:flex;flex-wrap:wrap;gap:8px"></div></div>
+
+<div id="p5" style="display:none"><div class="c np"><label>رپورٹ کی قسم</label><select id="rpk" style="width:100%"><option value="late">آج دیر سے آنے والے</option><option value="abs">بار بار غیر حاضر (3 یا زیادہ دن)</option><option value="weak">کمزور طلبہ</option><option value="hifz">حفظ کا نقشہ (مکمل پارے)</option><option value="week">ہفتہ وار / ماہانہ خلاصہ (والدین کے لیے)</option><option value="tj">تجوید کی غلطیاں</option><option value="cls">آج کی کلاس فہرست</option></select><div class="row" style="margin-top:6px"><select id="rpr"><option value="7">پچھلے 7 دن</option><option value="30">پچھلے 30 دن</option></select><button id="rpb">دیکھیں</button><button class="o" id="rpp">🖨 پرنٹ</button></div></div><div id="rpo"></div></div>
+<div id="p6" style="display:none">
+<div class="c np"><label>محفل / تقریب کا نام</label><input id="evn" placeholder="مثلاً: محفلِ ختمِ بخاری"><div class="r" style="margin-top:6px"><div><label>تاریخ</label><input type="date" id="evd"></div><div><label>مقام</label><input id="evp" placeholder="جامعہ کا ہال"></div></div><div class="r" style="margin-top:6px"><div><label>شروع کا وقت</label><input type="time" id="evf"></div><div><label>ختم کا وقت</label><input type="time" id="evt"></div></div></div>
+<div class="c np"><label>پیغام کا متن ({n} کی جگہ ہر بچے کا نام آئے گا)</label><textarea id="evx" rows="6" style="width:100%;font:inherit;font-size:16px;padding:6px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)"></textarea><div class="row" style="margin-top:8px"><label class="bt o" for="pf2" style="cursor:pointer">📷 پوسٹ کی تصویر چنیں</label><input type="file" id="pf2" accept="image/*" style="display:none"><button class="x" id="evi" style="display:none">تصویر ہٹائیں</button></div><div id="evim" style="margin-top:8px"></div></div>
+<div class="c np"><div class="n">ہر والد کو بھیجنے کے لیے بٹن دبائیں۔ تصویر ہو تو وہ بھی ساتھ جائے گی۔</div><div id="evl"></div></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id),KEY="jamia-mukammal";
+const T=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+let D={j:"",c:"",n:0,s:[],days:{}};
+try{const r=localStorage.getItem(KEY)||localStorage.getItem("jamia-class-register");if(r)D=JSON.parse(r)}catch(e){}
+D.days=D.days||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}syncQ()};
+let stt=null;
+function syncQ(){if(!D.gurl)return;clearTimeout(stt);stt=setTimeout(pushS,1500)}
+async function pushS(){if(!D.gurl)return;const st=$("sst");if(st)st.textContent="⏳ شیٹ میں محفوظ ہو رہا ہے...";try{await fetch(D.gurl,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(D)});if(st)st.textContent="✔ شیٹ میں محفوظ ہو گیا "+new Date().toLocaleTimeString("ur-PK")}catch(e){if(st)st.textContent="✖ شیٹ میں محفوظ نہیں ہوا، انٹرنیٹ دیکھیں"}}
+async function pullS(){if(!D.gurl)return toast("پہلے شیٹ کا لنک لکھیں");try{const r=await fetch(D.gurl+"?action=load");const x=JSON.parse(await r.text());if(x&&Array.isArray(x.s)){D=x;D.days=D.days||{};localStorage.setItem(KEY,JSON.stringify(D));draw();drawS();drawC();toast("شیٹ سے ڈیٹا آ گیا")}else toast("شیٹ میں ابھی ڈیٹا نہیں")}catch(e){toast("شیٹ سے ڈیٹا نہیں آ سکا")}}
+let day=T(),mode="in",open="",tt,bt,ac,stream,busy=0,last="",lt=0,snd=true,ses=new Date().getHours()<13?"m":"a";
+const E=()=>({e:[],p:"",l:"",q:"",m:""});
+const R=id=>(D.days[day]||{})[id]||E();
+const W=id=>{const d=D.days[day]||(D.days[day]={});return d[id]||(d[id]=E())};
+function wa(p){let d=(p||"").replace(/\D/g,"");if(d.startsWith("92"))return d;if(d.startsWith("0"))return"92"+d.slice(1);return d}
+const esc=x=>String(x).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+function f(v){let[h,m]=v.split(":").map(Number);return(h<12?"صبح":h<16?"دوپہر":h<19?"شام":"رات")+" "+(h%12||12)+":"+String(m).padStart(2,"0")}
+const mn=(a,b)=>{let[h1,m1]=a.split(":").map(Number),[h2,m2]=b.split(":").map(Number);return Math.max(0,h2*60+m2-h1*60-m1)};
+const dur=t=>{let h=Math.floor(t/60),m=t%60;return((h?h+" گھنٹے":"")+(h&&m?" ":"")+(m?m+" منٹ":""))||"0 منٹ"};
+const st=r=>{const l=r.e.filter(x=>sx(x)==ses).slice(-1)[0];return!l?"rd":l.k=="in"?"g":"y"};
+function lp(id){const ks=Object.keys(D.days).filter(k=>k<day).sort().reverse();for(const k of ks){const r=D.days[k][id];if(r&&r.p)return r.p}return""}
+function toast(x){const t=$("t");t.textContent=x;t.style.display="block";clearTimeout(tt);tt=setTimeout(()=>t.style.display="none",2200)}
+const MA=id=>{const w=W(id);if(!Array.isArray(w.m))w.m=[];return w.m};
+const hasM=r=>Array.isArray(r.m)?r.m.some(x=>x.p):!!r.m;
+const mTxt=r=>Array.isArray(r.m)?r.m.filter(x=>x.p).map(x=>"پارہ "+x.p+" ("+(x.h=="h"?"نصف":"مکمل")+")").join("، "):(r.m?r.m+" پارے":"");
+const sx=x=>x.s||(+x.t.slice(0,2)<13?"m":"a");
+const tmS=r=>["m","a"].map(k=>{const v=r.e.filter(x=>sx(x)==k);return v.length?(k=="m"?"صبح":"دوپہر")+": "+v.map(x=>(x.k=="in"?"آمد ":"روانگی ")+f(x.t)).join("، "):""}).filter(Boolean).join(" | ");
+function unlock(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();speechSynthesis.speak(new SpeechSynthesisUtterance(""))}catch(e){}}
+function beep(hz,ms){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=hz;g.gain.value=.3;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+ms/1000)}catch(e){}}
+function say(t){if(!snd)return;try{const u=new SpeechSynthesisUtterance(t);u.lang="ur-PK";u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function showBig(t,c,ph){const b=$("big");b.textContent="";if(ph){const i=document.createElement("img");i.src=ph;i.className="bg";b.appendChild(i)}b.appendChild(document.createTextNode(t));b.className=c;b.style.display="block";clearTimeout(bt);bt=setTimeout(()=>b.style.display="none",2500)}
+function good(s){beep(1000,150);say(s.n);showBig(s.n+(mode=="in"?" — آمد ✔":" — روانگی ✔"),mode=="in"?"":"o2",s.ph)}
+function bad(m){beep(300,300);toast(m)}
+function scan(id){const s=D.s.find(x=>x.id===id);if(!s)return bad("یہ QR اس کلاس کا نہیں");
+const l=R(id).e.filter(x=>sx(x)==ses).slice(-1)[0];
+if(mode=="in"&&l&&l.k=="in")return bad(s.n+" پہلے ہی جامعہ میں ہے");
+if(mode=="out"&&(!l||l.k=="out"))return bad(s.n+" کی روانگی نہیں لگ سکتی، وہ جامعہ میں نہیں");
+const d=new Date();W(id).e.push({k:mode,s:ses,t:String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")});save();
+try{navigator.vibrate&&navigator.vibrate(80)}catch(e){}
+good(s);draw()}
+function rep(s){const r=R(s.id);if(D.phys)return repP(s,r);
+if(!r.e.length)return"السلام علیکم!\n"+s.n+" آج جامعہ حاضر نہیں ہوا۔";
+let d="";try{d=new Date(day+"T00:00:00").toLocaleDateString("ur-PK")}catch(e){}
+let tot=0,L=[];
+[["m","🌅 صبح کا وقت"],["a","🌇 دوپہر کا وقت"]].forEach(([k,nm])=>{const v=r.e.filter(x=>sx(x)==k);if(!v.length){L.push(nm+": غیر حاضر");return}let ls=null,z=[];v.forEach(x=>{if(x.k=="in"){z.push("آمد "+f(x.t));ls=x.t}else{z.push("روانگی "+f(x.t));if(ls)tot+=mn(ls,x.t);ls=null}});L.push(nm+": "+z.join("، "))});
+const p=r.p||lp(s.id),has=r.l||r.q||hasM(r);
+return"السلام علیکم!\n"+s.n+" کی آج کی رپورٹ ("+d+")\n\n"+L.join("\n")+"\n⏱ جامعہ میں کل وقت: "+dur(tot)+"\nتاخیر / جلدی روانگی: "+lateTot(r)+" منٹ\n\n"+(has?"📖 سبق: "+(p?p+" ویں پارے میں ":"")+(r.l||0)+" سطریں\n🔁 سبقی: "+(r.q||0)+" ربع\n📚 منزل: "+(mTxt(r)||"—"):"📖 آج سبق درج نہیں")+(r.lv?"\nرخصت: "+r.lv:"")+(r.tj?"\nتجوید: "+r.tj:"")+(r.kn?"\nدرس نظامی: "+r.kn+" ("+(r.kl||0)+" اسباق)":"")+"\n\nجزاک اللہ خیراً"}
+const ns=()=>D.s.filter(s=>{const r=R(s.id);return r.e.length&&!r.l&&!r.q&&!hasM(r)}).length;
+function xHtml(id,r){return'<div class="p"><div class="f"><label>رخصت (وجہ)<input data-id="'+id+'" data-k="lv" value="'+esc(r.lv||"")+'"></label><label>تجوید کی غلطیاں<input data-id="'+id+'" data-k="tj" value="'+esc(r.tj||"")+'"></label><label>درس نظامی: کتاب<input data-id="'+id+'" data-k="kn" value="'+esc(r.kn||"")+'"></label><label>کتاب کے اسباق<input type="number" data-id="'+id+'" data-k="kl" value="'+esc(r.kl||"")+'"></label></div></div>'}
+function mHtml(id,r){const a=Array.isArray(r.m)?r.m:[];return xHtml(id,r)+'<div class="p" style="margin-top:6px"><label>📚 منزل (کون سا پارہ، نصف یا مکمل)</label>'+a.map((x,i)=>'<div class="row" style="margin:4px 0;flex-wrap:nowrap"><input type="number" min="1" max="30" inputmode="numeric" placeholder="پارہ نمبر (1 سے 30)" data-id="'+id+'" data-mi="'+i+'" data-mk="p" value="'+esc(x.p||"")+'"><select data-id="'+id+'" data-mi="'+i+'" data-mk="h"><option value="f"'+(x.h=="h"?"":" selected")+'>مکمل</option><option value="h"'+(x.h=="h"?" selected":"")+'>نصف</option></select><button class="x" data-a="mr" data-id="'+id+'" data-mi="'+i+'">✕</button></div>').join("")+'<button class="o" data-a="ma" data-id="'+id+'" style="margin-top:4px">➕ منزل کا پارہ شامل کریں</button>'+(!a.length&&r.m?'<div class="n">پرانا اندراج: '+esc(r.m)+' پارے</div>':"")+'</div>'}
+function draw(){
+$("jn").value=D.j;$("cn").value=D.c;$("dt").value=day;logo();
+const c={g:0,y:0,rd:0};D.s.forEach(s=>c[st(R(s.id))]++);
+$("k").innerHTML="<div><b>"+c.g+"</b>جامعہ میں</div><div><b>"+c.y+"</b>چھٹی پر</div><div><b>"+c.rd+"</b>غیر حاضر</div><div><b id='ns'>"+ns()+"</b>سبق درج نہیں</div>";
+if(!D.s.length){$("list").innerHTML='<div class="c n">پہلے "طلبہ اور QR" ٹیب میں بچے شامل کریں۔</div>';return}
+$("list").innerHTML=D.s.map(s=>{const r=R(s.id),tm=D.phys?"":tmS(r);
+return'<div class="c"><div class="row"><span class="d '+st(r)+'"></span>'+av(s,40)+'<div class="nm">'+esc(s.n||"—")+'<div class="tm">'+(tm||(D.phys?"":"ابھی نہیں آیا"))+'</div></div><button class="att" data-a="s" data-id="'+s.id+'">سکین</button><button class="o" data-a="e" data-id="'+s.id+'">✏️</button></div>'+
+(open==s.id?'<div class="p"><div class="f"><label>پارہ نمبر<input type="number" data-k="p" data-id="'+s.id+'" placeholder="'+lp(s.id)+'" value="'+esc(r.p)+'"></label><label>سبق (سطریں)<input type="number" data-k="l" data-id="'+s.id+'" value="'+esc(r.l)+'"></label><label>سبقی (ربع)<input type="number" data-k="q" data-id="'+s.id+'" value="'+esc(r.q)+'"></label></div>'+mHtml(s.id,r)+'<div class="wa" id="w">'+esc(rep(s))+'</div><a class="bt" id="a" target="_blank" rel="noopener" href="https://wa.me/'+wa(s.p)+'?text='+encodeURIComponent(rep(s))+'">والد کو واٹس ایپ پر  بھیجیں</a>'+(s.ph?' <button class="o" data-a="sh" data-id="'+s.id+'">📤 تصویر کے ساتھ بھیجیں</button>':"")+(wa(s.p)?"":'<p class="n">والد کا نمبر درج نہیں، واٹس ایپ میں خود رابطہ چنیں۔</p>')+'</div>':"")+"</div>"}).join("")}
+$("list").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.a=="s")scan(b.dataset.id);else if(b.dataset.a=="sh")shareRep(b.dataset.id);else if(b.dataset.a=="ma"){MA(b.dataset.id).push({p:"",h:"f"});save();draw()}else if(b.dataset.a=="mr"){MA(b.dataset.id).splice(+b.dataset.mi,1);save();draw()}else{open=open==b.dataset.id?"":b.dataset.id;draw()}});
+$("list").addEventListener("input",e=>{const t=e.target,id=t.dataset.id;if(!id)return;if(t.dataset.mi!==undefined){const m=MA(id)[+t.dataset.mi];if(m)m[t.dataset.mk]=t.value}else if(t.dataset.k)W(id)[t.dataset.k]=t.value;else return;save();const s=D.s.find(x=>x.id===id);$("w").textContent=rep(s);$("a").href="https://wa.me/"+wa(s.p)+"?text="+encodeURIComponent(rep(s));$("ns").textContent=ns()});
+$("mi").onclick=()=>{mode="in";$("mi").className="on";$("mo").className=""};
+$("mo").onclick=()=>{mode="out";$("mo").className="on";$("mi").className=""};
+$("dt").onchange=e=>{day=e.target.value||T();open="";draw()};
+async function camOn(){unlock();const ce=$("ce");ce.textContent="";
+if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){ce.textContent="اس طریقے سے کھولنے پر براؤزر کیمرہ نہیں کھولنے دیتا (فائل براہ راست کھولی گئی ہے)۔ \"📸 تصویر لے کر سکین\" بٹن استعمال کریں، یا فائل کو HTTPS ویب سائٹ پر رکھیں۔";return}
+if(!window.jsQR){ce.textContent="QR پڑھنے والا حصہ لوڈ نہیں ہوا، انٹرنیٹ چالو کر کے صفحہ دوبارہ کھولیں۔";return}
+try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}}});const v=$("v");v.srcObject=stream;await v.play();$("cam").style.display="block";$("cb").textContent="⏹ کیمرہ بند کریں";loop()}
+catch(e){const n=e&&e.name;ce.textContent=n=="NotAllowedError"?"کیمرے کی اجازت بند ہے۔ ایڈریس بار کے ساتھ تالے یا سیٹنگ کے نشان پر دبا کر کیمرہ Allow کریں، پھر دوبارہ کوشش کریں۔":n=="NotFoundError"?"اس ڈیوائس میں کیمرہ نہیں ملا۔":"کیمرہ نہیں کھل سکا ("+n+")۔ \"📸 تصویر لے کر سکین\" بٹن آزمائیں۔"}}
+function camOff(){if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;$("cam").style.display="none";$("cb").textContent="📷 کیمرے سے QR سکین کریں"}
+function loop(){if(!stream)return;const v=$("v");if(v.readyState===4&&window.jsQR){const c=document.createElement("canvas");c.width=v.videoWidth;c.height=v.videoHeight;const x=c.getContext("2d");x.drawImage(v,0,0);const q=jsQR(x.getImageData(0,0,c.width,c.height).data,c.width,c.height);if(q&&q.data&&(q.data!==last||Date.now()-lt>3000)){last=q.data;lt=Date.now();scan(q.data)}}setTimeout(loop,250)}
+$("cb").onclick=()=>stream?camOff():camOn();
+$("ph").onclick=()=>{unlock();$("pf").click()};
+$("pf").onchange=e=>{const fl=e.target.files[0];e.target.value="";if(!fl)return;const im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;const x=c.getContext("2d");x.drawImage(im,0,0,c.width,c.height);const q=window.jsQR&&jsQR(x.getImageData(0,0,c.width,c.height).data,c.width,c.height);URL.revokeObjectURL(im.src);if(q&&q.data)scan(q.data);else bad("QR پڑھا نہیں گیا، کارڈ قریب سے دوبارہ تصویر لیں")};im.src=URL.createObjectURL(fl)};
+$("sn").onclick=()=>{snd=!snd;$("sn").textContent=snd?"🔊 آواز: چالو":"🔇 آواز: بند"};
+function setS(v){ses=v;$("s1").className=v=="m"?"on":"";$("s2").className=v=="a"?"on":"";draw()}
+$("s1").onclick=()=>setS("m");$("s2").onclick=()=>setS("a");
+
+function drawS(){
+$("cnt").textContent="کل طلبہ: "+D.s.length;const L=$("sl");L.innerHTML="";
+D.s.forEach((s,i)=>{const d=document.createElement("div");d.className="c s";
+d.innerHTML='<div class="q"></div><div><div class="row" style="flex-wrap:nowrap">'+av(s,48)+'<input data-i="'+i+'" data-k="n" placeholder="نام" value="'+esc(s.n)+'"></div><input data-i="'+i+'" data-k="p" inputmode="tel" placeholder="والد کا واٹس ایپ نمبر" value="'+esc(s.p)+'" style="margin-top:6px"><input data-i="'+i+'" data-k="f" placeholder="ولدیت (والد کا نام)" value="'+esc(s.f||"")+'" style="margin-top:6px"><input data-i="'+i+'" data-k="c" inputmode="numeric" placeholder="شناختی کارڈ / ب فارم نمبر (اختیاری)" value="'+esc(s.c||"")+'" style="margin-top:6px"><div class="n">'+s.id+' · <span class="v">'+(wa(s.p)?"واٹس ایپ: "+wa(s.p):"نمبر درج نہیں")+'</span></div><div class="row np" style="margin-top:4px"><a class="bt o" target="_blank" rel="noopener" href="https://wa.me/'+wa(s.p)+'">نمبر جانچیں</a><a class="bt o dl" download="'+s.id+'.png">QR محفوظ کریں</a><button class="o" data-ph="'+i+'">'+(s.ph?"🖼 تصویر بدلیں":"🖼 تصویر")+'</button>'+(s.ph?'<button class="x" data-px="'+i+'">تصویر ہٹائیں</button>':"")+'<button class="x" data-d="'+i+'">حذف</button></div></div>';
+L.appendChild(d);const q=d.querySelector(".q");
+try{new QRCode(q,{text:s.id,width:96,height:96});setTimeout(()=>{const im=q.querySelector("img");if(im&&im.src)d.querySelector(".dl").href=im.src},80)}catch(e){q.textContent=s.id}})}
+$("sl").addEventListener("input",e=>{const t=e.target,i=t.dataset.i;if(i===undefined)return;D.s[i][t.dataset.k]=t.value;save();if(t.dataset.k=="p"){const c=t.closest(".c"),w=wa(t.value);c.querySelector(".v").textContent=w?"واٹس ایپ: "+w:"نمبر درج نہیں";c.querySelector("a").href="https://wa.me/"+w}});
+$("sl").addEventListener("click",e=>{const d=e.target.dataset.d;if(d===undefined)return;if(confirm("کیا آپ اس بچے کو حذف کرنا چاہتے ہیں؟")){D.s.splice(+d,1);save();drawS()}});
+$("add").onclick=()=>{const n=$("nn").value.trim();if(!n){$("nn").focus();return}D.n++;D.s.push({id:"J-"+String(D.n).padStart(3,"0"),n:n,p:$("np").value.trim()});$("nn").value="";$("np").value="";save();drawS();$("nn").focus()};
+$("pr").onclick=()=>window.print();
+$("jn").oninput=e=>{D.j=e.target.value;save()};$("cn").oninput=e=>{D.c=e.target.value;save()};
+$("bk").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+JSON.stringify(D,null,1)],{type:"application/json;charset=utf-8"}));a.download="jamia-backup-"+T()+".json";a.click()};
+$("rs").onclick=()=>$("fl").click();
+$("fl").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result.replace(/^\ufeff/,""));if(x&&Array.isArray(x.s)){D=x;D.days=D.days||{};save();draw();drawS();toast("بیک اپ واپس آ گیا")}else alert("یہ بیک اپ فائل درست نہیں")}catch(err){alert("یہ بیک اپ فائل درست نہیں")}};r.readAsText(f)};
+function listHtml(){
+const days=Object.keys(D.days).sort().reverse();
+const dn=k=>{try{return new Date(k+"T00:00:00").toLocaleDateString("ur-PK")}catch(x){return k}};
+const th=a=>"<tr>"+a.map(x=>"<th>"+x+"</th>").join("")+"</tr>";
+const td=a=>"<tr>"+a.map(x=>"<td>"+esc(x)+"</td>").join("")+"</tr>";
+let h='<!DOCTYPE html><html lang="ur" dir="rtl"><head><meta charset="utf-8"><title>'+esc((D.j||"جامعہ")+" — فہرست")+'</title><meta name="viewport" content="width=device-width, initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet"><style>body{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Alvi Nastaleeq",serif;line-height:2.4;margin:16px;color:#111}h1,h2,h3{text-align:center;margin:4px}table{width:100%;border-collapse:collapse;margin:10px 0 24px}th,td{border:1px solid #888;padding:2px 8px;text-align:center;font-size:15px}th{background:#e6eee8}.pb{page-break-before:always}@media print{button{display:none}}</style></head><body>';
+h+=(D.logo?'<p style="text-align:center"><img src="'+D.logo+'" style="max-height:90px"></p>':"")+"<h1>"+esc(D.j||"جامعہ")+"</h1><h2>"+esc(D.c||"")+'</h2><p style="text-align:center">فہرست کی تاریخ: '+dn(T())+" — کل طلبہ: "+D.s.length+'</p><p style="text-align:center"><button onclick="window.print()">🖨 چھاپیں</button></p>';
+h+="<h3>طلبہ کی فہرست</h3><table>"+th(["نمبر","نام","شناختی نمبر","والد کا واٹس ایپ نمبر"])+D.s.map((s,i)=>"<tr><td>"+(i+1)+"</td><td>"+(s.ph?'<img src="'+s.ph+'" width="40" height="40" style="border-radius:50%;object-fit:cover;vertical-align:middle"> ':"")+esc(s.n)+"</td><td>"+esc(s.id)+"</td><td>"+esc(s.p||"—")+"</td></tr>").join("")+"</table>";
+days.forEach(k=>{
+h+='<h3 class="pb">'+dn(k)+"</h3><table>"+th(["نمبر","نام","صبح آمد","صبح روانگی","دوپہر آمد","دوپہر روانگی","کل وقت","پارہ","سبق (سطریں)","سبقی (ربع)","منزل"])+
+D.s.map((s,i)=>{const r=(D.days[k]||{})[s.id]||E();let tot=0;
+const c=sn=>{const v=r.e.filter(x=>sx(x)==sn);let ls=null;v.forEach(x=>{if(x.k=="in")ls=x.t;else{if(ls)tot+=mn(ls,x.t);ls=null}});const a=v.filter(x=>x.k=="in").map(x=>f(x.t)).join("، "),b=v.filter(x=>x.k=="out").map(x=>f(x.t)).join("، ");return[a||"—",b||"—"]};
+const m=c("m"),a=c("a");
+return td([i+1,s.n,m[0],m[1],a[0],a[1],r.e.length?dur(tot):"غیر حاضر",r.p||"—",r.l||"—",r.q||"—",mTxt(r)||"—"])}).join("")+"</table>"});
+return h+"</body></html>"}
+$("lst").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([listHtml()],{type:"text/html;charset=utf-8"}));a.download="jamia-fehrist-"+T()+".html";a.click()};
+const av=(s,n)=>s.ph?'<img class="av" alt="" src="'+s.ph+'" style="width:'+n+'px;height:'+n+'px">':"";
+let pi=-1;
+function rz(file,max,sq,type,cb){const im=new Image();im.onload=()=>{let w=im.width,h=im.height,x0=0,y0=0,cw,ch;if(sq){const m=Math.min(w,h);x0=(w-m)/2;y0=(h-m)/2;w=h=m;cw=ch=Math.min(max,m)}else{const k=Math.min(1,max/Math.max(w,h));cw=Math.round(w*k);ch=Math.round(h*k)}const c=document.createElement("canvas");c.width=cw;c.height=ch;c.getContext("2d").drawImage(im,x0,y0,w,h,0,0,cw,ch);URL.revokeObjectURL(im.src);cb(c.toDataURL(type,.75))};im.onerror=()=>toast("تصویر کھل نہیں سکی");im.src=URL.createObjectURL(file)}
+function logo(){const i=$("li");i.style.display=D.logo?"block":"none";if(D.logo)i.src=D.logo;$("lp").style.display=D.logo?"none":"block";$("lrm").style.display=D.logo?"":"none"}
+$("lf").onchange=e=>{const fl=e.target.files[0];e.target.value="";if(fl)rz(fl,260,false,"image/png",u=>{D.logo=u;save();logo()})};
+$("lrm").onclick=()=>{delete D.logo;save();logo()};
+$("sf").onchange=e=>{const fl=e.target.files[0];e.target.value="";if(fl&&pi>=0)rz(fl,160,true,"image/jpeg",u=>{D.s[pi].ph=u;save();drawS()})};
+$("sl").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.ph!==undefined){pi=+b.dataset.ph;$("sf").click()}else if(b.dataset.px!==undefined&&confirm("کیا تصویر ہٹانی ہے؟")){delete D.s[+b.dataset.px].ph;save();drawS()}});
+function d2f(u,n){const a=u.split(","),m=a[0].match(/:(.*?);/)[1],b=atob(a[1]),u8=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u8[i]=b.charCodeAt(i);return new File([u8],n,{type:m})}
+async function shareRep(id){const s=D.s.find(x=>x.id===id),txt=rep(s);
+try{const file=d2f(s.ph,s.id+".jpg");if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:txt});return}}catch(e){if(e&&e.name=="AbortError")return}
+toast("اس فون پر تصویر کے ساتھ شیئر نہیں ہو سکا، صرف لکھی رپورٹ کھل رہی ہے");window.open("https://wa.me/"+wa(s.p)+"?text="+encodeURIComponent(txt),"_blank")}
+function drawC(){
+$("ad").value=D.addr||"";$("gu").value=D.gurl||"";$("jp").value=D.jph||"";$("sc").checked=!!D.sc;$("sp").checked=!!D.sp;
+const L=$("cd");L.innerHTML="";
+if(!D.s.length){L.innerHTML='<div class="c n">پہلے "طلبہ" ٹیب میں بچے شامل کریں۔</div>';return}
+D.s.forEach(s=>{const k=document.createElement("div");k.className="idc";
+k.innerHTML='<div class="ih">'+(D.logo?'<img src="'+D.logo+'" alt="">':"")+'<b>'+esc(D.j||"جامعہ")+'</b></div>'+(s.ph?'<img class="av" alt="" src="'+s.ph+'" style="width:44px;height:44px;margin-top:4px">':"")+'<b style="font-size:14px">'+esc(s.n||"—")+'</b><div>ولدیت: '+esc(s.f||"—")+'</div><div>کلاس: '+esc(D.c||"—")+'</div><div>رجسٹر نمبر: '+esc(s.id)+'</div>'+(D.sc&&s.c?'<div>شناختی کارڈ: '+esc(s.c)+'</div>':"")+(D.sp&&s.p?'<div>والد کا فون: '+esc(s.p)+'</div>':"")+'<div class="qq"></div><div class="if">'+esc(D.addr||"پتا درج نہیں")+(D.jph?"<br>جامعہ کا فون: "+esc(D.jph):"")+"</div>";
+k.insertAdjacentHTML("beforeend",'<button class="o np dlc" style="margin-top:6px">⬇ اس بچے کا کارڈ (PNG)</button> <button class="o np ecb" style="margin-top:6px">✏️ تصحیح</button>');k.dataset.id=s.id;L.appendChild(k);const q=k.querySelector(".qq");try{new QRCode(q,{text:s.id,width:76,height:76})}catch(e){q.textContent=s.id}})}
+$("ad").onchange=e=>{D.addr=e.target.value;save();drawC()};
+$("jp").onchange=e=>{D.jph=e.target.value;save();drawC()};
+$("sc").onchange=e=>{D.sc=e.target.checked;save();drawC()};
+$("sp").onchange=e=>{D.sp=e.target.checked;save();drawC()};
+$("pc").onclick=()=>window.print();
+$("cd").addEventListener("click",e=>{const b=e.target.closest(".dlc");if(!b)return;const card=b.closest(".idc");const id=card.dataset.id;const s=D.s.find(x=>x.id===id);if(!window.html2canvas)return toast("کارڈ بنانے والا حصہ لوڈ نہیں ہوا، انٹرنیٹ دیکھیں");html2canvas(card,{scale:2,useCORS:true,backgroundColor:"#ffffff",onclone:d=>d.querySelectorAll(".np").forEach(x=>x.remove())}).then(c=>c.toBlob(bl=>{const u=URL.createObjectURL(bl);const a=document.createElement("a");a.href=u;a.download=id+"-"+((s&&s.n)||"card")+".png";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)})).catch(()=>toast("کارڈ ڈاؤن لوڈ نہیں ہو سکا، دوبارہ کوشش کریں"))});
+$("gu").onchange=e=>{D.gurl=e.target.value.trim();save()};
+$("pl").onclick=pullS;
+$("ps").onclick=pushS;
+const RK={late:"آج دیر سے آنے والے (8:30 کے بعد)",abs:"بار بار غیر حاضر",weak:"کمزور طلبہ",hifz:"حفظ کا نقشہ",week:"ہفتہ وار / ماہانہ خلاصہ",tj:"تجوید کی غلطیاں",cls:"آج کی کلاس فہرست"};
+function dayList(n){const o=[];for(let i=0;i<n;i++){const d=new Date(day+"T00:00:00");d.setDate(d.getDate()-i);o.push(d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"))}return o}
+function stat(id,n){const o={ab:0,la:0,pr:0,lv:0};dayList(n).forEach(k=>{const dd=D.days[k];if(!dd)return;const r=dd[id]||E();if(!r.e.length){if(r.lv)o.lv++;else o.ab++;return}o.pr++;const fi=r.e.find(x=>x.k=="in"&&sx(x)=="m");o.la+=lateTot(r)});return o}
+function hifzOf(id){const o={};Object.keys(D.days).sort().forEach(k=>{const r=(D.days[k]||{})[id];if(!r||!Array.isArray(r.m))return;r.m.forEach(x=>{if(x.p&&x.h!="h"&&!o[x.p])o[x.p]=k})});return o}
+function rpHtml(k,n){
+const tb=(h,rows)=>'<table style="width:100%;border-collapse:collapse;font-size:14px"><tr>'+h.map(x=>'<th style="border:1px solid #999;padding:3px;background:#eee">'+x+'</th>').join("")+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td style="border:1px solid #999;padding:3px;text-align:center">'+esc(x)+'</td>').join("")+'</tr>').join("")+'</table>';
+const rows=[];
+if(k=="cls"){D.s.forEach(s=>{const r=(D.days[day]||{})[s.id]||E();rows.push([s.n,r.e.length?(st(r)=="g"?"جامعہ میں":"چھٹی پر"):(r.lv?"رخصت":"غیر حاضر"),tmS(r)||"—",mTxt(r)||"—",r.kn?r.kn+" ("+(r.kl||0)+")":"—"])});return tb(["نام","حالت","آمد/روانگی","منزل","درس نظامی"],rows)}
+if(k=="late"){D.s.forEach(s=>{const r=(D.days[day]||{})[s.id]||E();const lm=lateTot(r);if(lm>0)rows.push([s.n,lm+" منٹ"])});return rows.length?tb(["نام","کل تاخیر"],rows):"<p>آج کوئی تاخیر نہیں</p>"}
+if(k=="abs"){D.s.forEach(s=>{const x=stat(s.id,n);if(x.ab>=3)rows.push([s.n,x.ab,x.lv])});return rows.length?tb(["نام","غیر حاضر دن","رخصت"],rows):"<p>کوئی نہیں</p>"}
+if(k=="weak"){D.s.forEach(s=>{const x=stat(s.id,n);if(x.ab>=2||x.la>=30)rows.push([s.n,x.ab,x.la,x.pr])});return rows.length?tb(["نام","غیر حاضر","دیر سے آمد","حاضر دن"],rows):"<p>کوئی کمزور طالب علم نظر نہیں آیا</p>"}
+if(k=="hifz"){D.s.forEach(s=>{const h=hifzOf(s.id),ks=Object.keys(h).map(Number).sort((a,b)=>a-b);rows.push([s.n,ks.length,ks.map(p=>p+" ("+h[p]+")").join("، ")||"—"])});return tb(["نام","مکمل پارے","پارے (تاریخ کے ساتھ)"],rows)}
+if(k=="week"){D.s.forEach(s=>{const x=stat(s.id,n),h=hifzOf(s.id);rows.push([s.n,x.pr,x.ab,x.la,x.lv,Object.keys(h).length])});return tb(["نام","حاضر دن","غیر حاضر","دیر","رخصت","مکمل پارے (کل)"],rows)}
+if(k=="tj"){dayList(n).forEach(dk=>{D.s.forEach(s=>{const r=((D.days[dk]||{})[s.id])||{};if(r.tj)rows.push([dk,s.n,r.tj])})});return rows.length?tb(["تاریخ","نام","غلطیاں"],rows):"<p>کوئی غلطی درج نہیں</p>"}
+return ""}
+function drawR(){const k=$("rpk").value,n=+$("rpr").value;if(D.phys&&["late","abs","cls"].includes(k)){$("rpo").innerHTML='<div class="c">حاضری فزیکل ہے، یہ رپورٹ آن لائن حاضری آن ہونے پر دستیاب ہوگی۔</div>';return}$("rpo").innerHTML='<div class="c"><h3 style="margin:0 0 6px;color:var(--ac)">'+RK[k]+'</h3>'+rpHtml(k,n)+'</div>'}
+$("rpb").onclick=drawR;$("rpk").onchange=drawR;$("rpr").onchange=drawR;
+$("rpp").onclick=()=>{document.body.classList.add("prt");window.print();setTimeout(()=>document.body.classList.remove("prt"),800)};
+function applyPhys(){document.body.classList.toggle("phys",!!D.phys);const b=$("phy");if(b)b.textContent=D.phys?"🗂 حاضری: فزیکل (آن لائن حاضری بند)":"💻 حاضری: آن لائن (QR سے)"}
+$("phy").onclick=()=>{D.phys=!D.phys;save();applyPhys();draw()};
+function repP(s,r){let d="";try{d=new Date(day+"T00:00:00").toLocaleDateString("ur-PK")}catch(e){}
+const p=r.p||lp(s.id),has=r.l||r.q||hasM(r);
+if(!has&&!r.kn&&!r.tj)return"السلام علیکم!\n"+s.n+" کی آج کی کارکردگی ("+d+") درج نہیں ہوئی۔";
+return"السلام علیکم!\n"+s.n+" کی آج کی کارکردگی ("+d+")\n\n"+(has?"📖 سبق: "+(p?p+" ویں پارے میں ":"")+(r.l||0)+" سطریں\n🔁 سبقی: "+(r.q||0)+" ربع\n📚 منزل: "+(mTxt(r)||"—"):"📖 آج سبق درج نہیں")+(r.tj?"\nتجوید: "+r.tj:"")+(r.kn?"\nدرس نظامی: "+r.kn+" ("+(r.kl||0)+" اسباق)":"")+"\n\nجزاک اللہ خیراً"}
+function evTxt(){const e=D.ev||{};if(e.x)return e.x;let ds="";if(e.d){try{ds=new Date(e.d+"T00:00:00").toLocaleDateString("ur-PK")}catch(x){ds=e.d}}return"السلام علیکم! {n} کے والد/والدہ محترم، جامعۃ الکبیر میں "+(e.n||"ایک خاص محفل")+" ہے۔\nتاریخ: "+(ds||"—")+"\nوقت: "+(e.f||"—")+" سے "+(e.t||"—")+" تک\nمقام: "+(e.p||"جامعہ")+"\n\nاپنے بچے کو وقت پر بھیجیں۔ جزاک اللہ خیراً"}
+function drawM(){const e=D.ev||{};$("evn").value=e.n||"";$("evd").value=e.d||"";$("evp").value=e.p||"";$("evf").value=e.f||"";$("evt").value=e.t||"";$("evx").value=evTxt();
+$("evim").innerHTML=e.img?'<img src="'+e.img+'" style="max-width:100%;border-radius:10px">':"";$("evi").style.display=e.img?"":"none";
+$("evl").innerHTML=D.s.length?D.s.map(s=>'<div class="row" style="margin:6px 0"><div class="nm" style="flex:1">'+esc(s.n||"—")+' <span class="n">'+(wa(s.p)?"":"(نمبر نہیں)")+'</span></div><button data-pm="'+s.id+'">📤 بھیجیں</button></div>').join(""):'<div class="n">پہلے "طلبہ" ٹیب میں بچے شامل کریں۔</div>'}
+["evn","evd","evp","evf","evt"].forEach(id=>$(id).addEventListener("input",()=>{const e=D.ev=D.ev||{};e.n=$("evn").value;e.d=$("evd").value;e.p=$("evp").value;e.f=$("evf").value;e.t=$("evt").value;if(!e.xm)e.x="";save();$("evx").value=evTxt()}));
+$("evx").addEventListener("input",()=>{D.ev=D.ev||{};D.ev.x=$("evx").value;D.ev.xm=true;save()});
+$("pf2").onchange=e=>{const fl=e.target.files[0];e.target.value="";if(fl)rz(fl,900,false,"image/jpeg",u=>{D.ev=D.ev||{};D.ev.img=u;save();drawM()})};
+$("evi").onclick=()=>{if(D.ev){delete D.ev.img};save();drawM()};
+$("evl").addEventListener("click",e=>{const b=e.target.closest("button[data-pm]");if(b)sendEv(b.dataset.pm)});
+async function sendEv(id){const s=D.s.find(x=>x.id===id);if(!s)return;const txt=evTxt().split("{n}").join(s.n);const e=D.ev||{};
+if(!wa(s.p))return toast(s.n+" کا نمبر درج نہیں");
+if(e.img){try{const file=d2f(e.img,"jamia-post.jpg");if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:txt});return}}catch(x){if(x&&x.name=="AbortError")return}
+const a=document.createElement("a");a.href=e.img;a.download="jamia-post.jpg";document.body.appendChild(a);a.click();a.remove();toast("تصویر محفوظ ہوئی، واٹس ایپ میں اسے ساتھ لگائیں")}
+window.open("https://wa.me/"+wa(s.p)+"?text="+encodeURIComponent(txt),"_blank")}
+let edId=null,edDay=null;
+const DW=(dk,id)=>{const d=D.days[dk]||(D.days[dk]={});return d[id]||(d[id]=E())};
+const mm=t=>{const q=(t||"0:0").split(":").map(Number);return q[0]*60+q[1]};
+function exp(sn,k){const c=D.sch||{};return sn=="m"?(k=="in"?(c.mi||"08:00"):(c.mo||"12:00")):(k=="in"?(c.ai||"13:30"):(c.ao||"16:30"))}
+function lateTot(r){const g=D.grace==null?5:+D.grace;let tot=0;["m","a"].forEach(sn=>{const v=r.e.filter(x=>sx(x)==sn);const ins=v.filter(x=>x.k=="in"),outs=v.filter(x=>x.k=="out");if(ins.length){const d=mm(ins[0].t)-mm(exp(sn,"in"));if(d>g)tot+=d}if(outs.length){const d=mm(exp(sn,"out"))-mm(outs[outs.length-1].t);if(d>g)tot+=d}});return tot}
+function initSet(){const c=D.sch||{};$("sMi").value=c.mi||"08:00";$("sMo").value=c.mo||"12:00";$("sAi").value=c.ai||"13:30";$("sAo").value=c.ao||"16:30";$("sGr").value=D.grace==null?5:D.grace}
+["sMi","sMo","sAi","sAo","sGr"].forEach(id=>$(id).addEventListener("change",()=>{D.sch={mi:$("sMi").value,mo:$("sMo").value,ai:$("sAi").value,ao:$("sAo").value};D.grace=+$("sGr").value||0;save();draw()}));
+function lockCheck(){if(D.pin)$("lock").style.display="flex"}
+function unlock(){if($("lkp").value===D.pin){$("lock").style.display="none";$("lkp").value=""}else{toast("PIN غلط ہے");$("lkp").value=""}}
+$("lk").onclick=unlock;$("lkp").addEventListener("keydown",e=>{if(e.key=="Enter")unlock()});
+$("pinS").onclick=()=>{const v=$("pinI").value.trim();if(!v)return toast("PIN لکھیں");D.pin=v;$("pinI").value="";save();toast("PIN محفوظ ہو گیا")};
+$("pinR").onclick=()=>{if(confirm("کیا PIN ہٹانا ہے؟")){delete D.pin;save();toast("PIN ہٹا دیا")}};
+function drawEd(){const box=$("ed");const s=edId&&D.s.find(x=>x.id===edId);if(!s){box.innerHTML="";return}
+if(!edDay)edDay=day;const r=(D.days[edDay]||{})[s.id]||E();
+box.innerHTML='<div class="c"><h3 style="margin:0 0 6px;color:var(--ac)">✏️ تصحیح: '+esc(s.n)+' ('+s.id+')</h3>'+
+'<label>نام</label><input data-ek="n" value="'+esc(s.n)+'">'+
+'<label>ولدیت</label><input data-ek="f" value="'+esc(s.f||"")+'">'+
+'<label>فون نمبر (صرف نمبر بدلیں)</label><input data-ek="p" inputmode="tel" value="'+esc(s.p||"")+'">'+
+'<label style="margin-top:8px">وقت کی تصحیح: تاریخ</label><input type="date" id="edd" value="'+edDay+'">'+
+(r.e.map((x,i)=>'<div class="row" style="margin:4px 0;flex-wrap:nowrap"><select data-ei="'+i+'" data-ek2="k"><option value="in"'+(x.k=="in"?" selected":"")+'>آمد</option><option value="out"'+(x.k=="out"?" selected":"")+'>روانگی</option></select><input type="time" data-ei="'+i+'" data-ek2="t" value="'+x.t+'"><button class="x" data-edel="'+i+'">حذف</button></div>').join("")||'<div class="n">اس دن کا کوئی وقت درج نہیں</div>')+
+'<div class="row" style="margin-top:8px"><button class="o" id="eadd">➕ وقت شامل کریں</button><button id="eclose">بند کریں</button></div></div>'}
+function evEdit(t){if(!edId)return;const s=D.s.find(x=>x.id===edId);if(!s)return;
+if(t.dataset.ek){s[t.dataset.ek]=t.value;save();drawC();drawS();return}
+if(t.dataset.ei!==undefined){const ev=DW(edDay,s.id).e[+t.dataset.ei];if(!ev)return;ev[t.dataset.ek2]=t.value;if(t.dataset.ek2=="t")ev.s=mm(ev.t)<mm(exp("a","in"))?"m":"a";save();drawC();drawS()}}
+$("ed").addEventListener("input",e=>evEdit(e.target));
+$("ed").addEventListener("change",e=>{if(e.target.id=="edd"){edDay=e.target.value||day;drawEd();return}evEdit(e.target)});
+$("ed").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!edId)return;
+if(b.dataset.edel!==undefined){DW(edDay,edId).e.splice(+b.dataset.edel,1);save();drawEd();drawC();return}
+if(b.id=="eadd"){DW(edDay,edId).e.push({k:"in",t:"08:00",s:"m"});save();drawEd();drawC();return}
+if(b.id=="eclose"){edId=null;drawEd()}});
+$("cd").addEventListener("click",e=>{const b=e.target.closest(".ecb");if(!b)return;edId=b.closest(".idc").dataset.id;edDay=day;drawEd();$("ed").scrollIntoView({behavior:"smooth"})});
+function tab(n){[1,2,3,4,5,6].forEach(i=>{$("p"+i).style.display=i==n?"":"none";$("b"+i).className=i==n?"on":""});document.body.className=n==4?"pc":"";if(n!=1)camOff();if(n==1)draw();if(n==2)drawS();if(n==4)drawC();if(n==5)drawR();if(n==6)drawM()}
+$("b1").onclick=()=>tab(1);$("b2").onclick=()=>tab(2);$("b3").onclick=()=>tab(3);$("b4").onclick=()=>tab(4);$("b5").onclick=()=>tab(5);$("b6").onclick=()=>tab(6);
+setS(ses);applyPhys();initSet();lockCheck();
+</script>
+</body>
+</html>
